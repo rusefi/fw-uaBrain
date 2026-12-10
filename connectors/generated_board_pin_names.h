@@ -42,6 +42,7 @@
 #define PIN_J2_8 MM100_IN_CAM
 #define PIN_J20_1 MM100_SPI3_MOSI
 #define PIN_J20_2 MM100_IN_D4
+#define PIN_On_board_MAP MM100_IN_MAP2_ANALOG
 #define PIN_J21_3_switch_inputs MM100_IN_AUX3
 #define PIN_J21_3_analog_inputs MM100_IN_AUX3_ANALOG
 #define PIN_J21_6 MM100_IN_MAP1_ANALOG
