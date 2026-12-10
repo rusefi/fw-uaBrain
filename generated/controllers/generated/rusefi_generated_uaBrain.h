@@ -62,8 +62,8 @@
 #define adc_channel_e_EFI_ADC_ERROR 50
 #define adc_channel_e_EFI_ADC_NONE 0
 #define adc_channel_e_EFI_ADC_TOTAL_CHANNELS 49
-#define adc_channel_e_enum 0="NONE",6="J15-2 Key Voltage",14="J16-1 IAT",4="J2-1 PPS1",15="J2-2 PPS2",8="J21-3 AIN2 / Digital input",11="J21-6 MAP",5="J4-3 TPS1",9="J4-4 TPS2",13="J4-7 CLT Coolant",1="J8-2 AIN1"
-#define adc_channel_e_fullenum "NONE","J8-2 AIN1","INVALID","INVALID","J2-1 PPS1","J4-3 TPS1","J15-2 Key Voltage","INVALID","J21-3 AIN2 / Digital input","J4-4 TPS2","INVALID","J21-6 MAP","INVALID","J4-7 CLT Coolant","J16-1 IAT","J2-2 PPS2"
+#define adc_channel_e_enum 0="NONE",6="J15-2 Key Voltage",14="J16-1 IAT",4="J2-1 PPS1",15="J2-2 PPS2",8="J21-3 AIN2 / Digital input",11="J21-6 MAP",5="J4-3 TPS1",9="J4-4 TPS2",13="J4-7 CLT Coolant",1="J8-2 AIN1",12="On-board MAP"
+#define adc_channel_e_fullenum "NONE","J8-2 AIN1","INVALID","INVALID","J2-1 PPS1","J4-3 TPS1","J15-2 Key Voltage","INVALID","J21-3 AIN2 / Digital input","J4-4 TPS2","INVALID","J21-6 MAP","On-board MAP","J4-7 CLT Coolant","J16-1 IAT","J2-2 PPS2"
 #define ADC_CHANNEL_NONE 0
 #define afr_sensor_s_size 20
 #define air_pressure_sensor_config_s_size 12
@@ -1689,7 +1689,7 @@
 #define show_default_engine_type false
 #define show_tcu_gauges false
 #define show_vvt_output_pin true
-#define SIGNATURE_HASH 3223809192
+#define SIGNATURE_HASH 267449723
 #define SIMULATOR_TUNE_BIN_FILE_NAME "generated/simulator_tune_image.bin"
 #define SIMULATOR_TUNE_BIN_FILE_NAME_PREFIX "generated/simulator_tune_image"
 #define SIMULATOR_TUNE_BIN_FILE_NAME_SUFFIX ".bin"
@@ -2357,7 +2357,7 @@
 #define ts_show_wbo_canbus_set_index true
 #define ts_show_wbo_canbus_set_type false
 #define ts_show_wot_enrichment true
-#define TS_SIGNATURE "rusEFI main.2026.12.10.uaBrain.3223809192"
+#define TS_SIGNATURE "rusEFI main.2026.12.10.uaBrain.267449723"
 #define TS_SIMULATE_CAN '>'
 #define TS_SIMULATE_CAN_char >
 #define TS_TEST_COMMAND 't'
