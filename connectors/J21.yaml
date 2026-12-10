@@ -3,6 +3,15 @@
 meta: config/boards/hellen_mm100_meta.h
 
 pins:
+  # MPXH6400A U3 on the board itself, net /INTERNAL_MAP -> module pad S12 IN_MAP2 (PC1)
+  - pin: On-board MAP
+    meta: MM100_IN_MAP2_ANALOG
+    class: analog_inputs
+    type: av
+    function: MAP Sensor Input
+    ts_name: On-board MAP
+    color: orange
+
   - pin: J21-1
     class: outputs
     ts_name: DC2-
